@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ENGR. IFEANYI JAMES CHIBUEZE - Student Profile</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 600px;
+            width: 100%;
+            overflow: hidden;
+            animation: slideIn 0.6s ease-out;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .profile-pic {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.2);
+            border: 4px solid white;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+        }
+
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 8px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .header .subtitle {
+            font-size: 14px;
+            opacity: 0.95;
+            letter-spacing: 1px;
+            font-weight: 500;
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section-title {
+            font-size: 16px;
+            font-weight: 700;
+            color: #667eea;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border-bottom: 2px solid #667eea;
+            padding-bottom: 10px;
+        }
+
+        .institution {
+            background: #f8f9ff;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 12px;
+            border-left: 4px solid #667eea;
+        }
+
+        .institution-name {
+            font-weight: 700;
+            color: #333;
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+
+        .institution-detail {
+            color: #666;
+            font-size: 14px;
+            margin: 3px 0;
+        }
+
+        .courses-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-top: 15px;
+        }
+
+        .course-badge {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 15px;
+            border-radius: 6px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 13px;
+        }
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .skill-tag {
+            background: #e8eaf6;
+            color: #667eea;
+            padding: 8px 14px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: 600;
+            border: 1px solid #667eea;
+        }
+
+        .info-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 12px;
+            padding: 10px 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+
+        .info-label {
+            font-weight: 600;
+            color: #333;
+            font-size: 14px;
+        }
+
+        .info-value {
+            color: #764ba2;
+            font-weight: 500;
+            font-size: 14px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 2px solid #f0f0f0;
+        }
+
+        .social-btn {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: #f0f0f0;
+            border: none;
+            cursor: pointer;
+            font-size: 20px;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .social-btn:hover {
+            background: #667eea;
+            color: white;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .cta-button {
+            width: 100%;
+            padding: 12px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.4);
+        }
+
+        @media (max-width: 480px) {
+            .header {
+                padding: 30px 15px;
+            }
+
+            .header h1 {
+                font-size: 22px;
+            }
+
+            .content {
+                padding: 25px;
+            }
+
+            .courses-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .container {
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="profile-pic">👨‍💼</div>
+            <h1>ENGR. IFEANYI JAMES CHIBUEZE</h1>
+            <p class="subtitle">LIONTECH ACADEMY CANADA</p>
+        </div>
+
+        <div class="content">
+            <!-- About Section -->
+            <div class="section">
+                <div class="section-title">About</div>
+                <p style="color: #666; line-height: 1.6; font-size: 14px;">
+                    Dedicated and passionate student at LIONTECH ACADEMY CANADA with expertise in cutting-edge technologies. 
+                    Pursuing comprehensive knowledge in multiple domains to become a proficient technology professional.
+                </p>
+            </div>
+
+            <!-- Education Section -->
+            <div class="section">
+                <div class="section-title">Education</div>
+                <div class="institution">
+                    <div class="institution-name">LIONTECH ACADEMY CANADA</div>
+                    <div class="institution-detail">🎓 Student</div>
+                    <div class="institution-detail">📍 Canada</div>
+                </div>
+            </div>
+
+            <!-- Specializations Section -->
+            <div class="section">
+                <div class="section-title">Areas of Study</div>
+                <div class="courses-grid">
+                    <div class="course-badge">☁️ CLOUD Computing</div>
+                    <div class="course-badge">🔒 CYBERSECURITY</div>
+                    <div class="course-badge">⚙️ DEVOPS</div>
+                    <div class="course-badge">🤖 AI</div>
+                </div>
+            </div>
+
+            <!-- Technical Skills Section -->
+            <div class="section">
+                <div class="section-title">Technical Skills</div>
+                <div class="skills-container">
+                    <span class="skill-tag">Cloud Architecture</span>
+                    <span class="skill-tag">Infrastructure</span>
+                    <span class="skill-tag">Security</span>
+                    <span class="skill-tag">DevOps</span>
+                    <span class="skill-tag">AI/ML</span>
+                    <span class="skill-tag">Automation</span>
+                    <span class="skill-tag">Git & GitHub</span>
+                    <span class="skill-tag">AWS</span>
+                </div>
+            </div>
+
+            <!-- Quick Info -->
+            <div class="section">
+                <div class="section-title">Quick Info</div>
+                <div class="info-row">
+                    <span class="info-label">Institution:</span>
+                    <span class="info-value">LIONTECH ACADEMY CANADA</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Status:</span>
+                    <span class="info-value">Active Student</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Focus Areas:</span>
+                    <span class="info-value">4 Specializations</span>
+                </div>
+            </div>
+
+            <!-- Call to Action -->
+            <button class="cta-button">📧 Get in Touch</button>
+
+            <!-- Social Links -->
+            <div class="social-links">
+                <button class="social-btn" title="GitHub">🐙</button>
+                <button class="social-btn" title="LinkedIn">💼</button>
+                <button class="social-btn" title="Email">✉️</button>
+                <button class="social-btn" title="Twitter">🐦</button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
